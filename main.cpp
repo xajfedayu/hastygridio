@@ -44,18 +44,33 @@ void center_digit() {
     (void)center;
 }
 
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
 extern "C" int radiant_haven();
-extern "C" void frost_thicket();
-extern "C" void bright_crescent();
-extern "C" void misty_quartz();
+extern "C" void ivory_compass();
+extern "C" void frost_beacon();
+extern "C" void lunar_grove();
 
 int main() {
     swap_values();
     greatest_divisor();
     sort_small();
     center_digit();
-    frost_thicket();
-    bright_crescent();
-    misty_quartz();
+    product_range();
+    balanced_sum();
+    ivory_compass();
+    frost_beacon();
+    lunar_grove();
     return radiant_haven();
 }
