@@ -57,10 +57,30 @@ void balanced_sum() {
     (void)balanced;
 }
 
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
 extern "C" int radiant_haven();
-extern "C" void ivory_compass();
-extern "C" void frost_beacon();
-extern "C" void lunar_grove();
+extern "C" void mellow_grove();
+extern "C" void eager_marble();
+extern "C" void clever_fjord();
+extern "C" void still_delta();
 
 int main() {
     swap_values();
@@ -69,8 +89,11 @@ int main() {
     center_digit();
     product_range();
     balanced_sum();
-    ivory_compass();
-    frost_beacon();
-    lunar_grove();
+    is_palindrome();
+    count_bits();
+    mellow_grove();
+    eager_marble();
+    clever_fjord();
+    still_delta();
     return radiant_haven();
 }
